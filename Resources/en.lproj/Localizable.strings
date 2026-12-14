@@ -1,0 +1,94 @@
+/* StoryDock - English. Fallback for every system language except Italian.
+   SwiftUI keys are the Italian source text used in Sources/StoryDock; StoryDockCore keys are "error.*" and "summary.*".
+   Plurals are in Localizable.stringsdict. Keep the same keys as it.lproj (checked by LocalizationTests). */
+
+/* App and About window */
+"StoryDock" = "StoryDock";
+"Informazioni su StoryDock" = "About StoryDock";
+"Connect. Sync. Listen." = "Connect. Sync. Listen.";
+"Versione %@ (%@)" = "Version %@ (%@)";
+"Versione %@" = "Version %@";
+"Versione di sviluppo" = "Development version";
+"StoryDock è un progetto indipendente e non ufficiale, non affiliato a FABA." = "StoryDock is an independent, unofficial project, not affiliated with FABA.";
+
+/* Common */
+"Caricamento…" = "Loading…";
+"Qualcosa è andato storto" = "Something went wrong";
+"Esci" = "Sign out";
+"Riprova" = "Try again";
+"Annulla" = "Cancel";
+
+/* Login */
+"Accedi con il tuo account FABA" = "Sign in with your FABA account";
+"Email" = "Email";
+"Password" = "Password";
+"Ricordami" = "Remember me";
+"Accedi" = "Sign in";
+
+/* Library */
+"Aggiungi nuova storia…" = "Add new story…";
+"Sincronizza" = "Sync";
+"Chiavetta" = "USB stick";
+"Scegli cartella…" = "Choose folder…";
+"Collega la chiavetta FABA-BOX" = "Connect the FABA-BOX USB stick";
+"Collega la chiavetta al Mac, poi premi \"Cerca di nuovo\". Oppure scegli a mano la cartella della chiavetta." = "Connect the USB stick to your Mac, then click \"Search again\". Or choose the USB stick's folder yourself.";
+"La cartella scelta non contiene MKI01." = "The chosen folder does not contain MKI01.";
+"Cerca di nuovo" = "Search again";
+"Nessun contenuto da scaricare per questo account." = "No content to download for this account.";
+"Aggiorna" = "Refresh";
+
+/* Section card */
+"Riscarica questa sezione" = "Download this section again";
+"Altre azioni" = "More actions";
+"Conferma: riscarica le tracce cambiate" = "Confirm: download the changed tracks again";
+"Mostra dettagli" = "Show details";
+"Nascondi dettagli" = "Hide details";
+"presente" = "present";
+"presente, non verificata" = "present, not verified";
+"mancante" = "missing";
+"da aggiornare" = "needs update";
+"cambiata: serve riscaricarla" = "changed: needs to be downloaded again";
+
+/* Pairing sheet */
+"Aggiungi una nuova storia" = "Add a new story";
+"Scrivi il codice che ti hanno dato con la nuova storia: verrà collegata al tuo account e potrai scaricarla sulla chiavetta." = "Enter the code that came with the new story: it will be linked to your account and you can download it to the USB stick.";
+"Codice" = "Code";
+"Chiudi" = "Close";
+"Aggiungi" = "Add";
+"Vuoi aggiungere la storia con il codice %@ al tuo account?" = "Do you want to add the story with code %@ to your account?";
+
+/* Sync and end screen */
+"Sincronizzazione in corso" = "Syncing";
+"Preparazione…" = "Preparing…";
+"Traccia" = "Track";
+"Totale: %lld di %lld" = "Total: %lld of %lld";
+"Sincronizzazione finita" = "Sync finished";
+"Scaricate: %lld" = "Downloaded: %lld";
+"Saltate: %lld" = "Skipped: %lld";
+"Fallite: %lld" = "Failed: %lld";
+"Chiavetta espulsa: puoi scollegarla." = "USB stick ejected: you can unplug it.";
+"Non è stato possibile espellere la chiavetta. Chiudi le finestre che la usano e riprova." = "Could not eject the USB stick. Close any windows that are using it and try again.";
+"Torna alla libreria" = "Back to library";
+"Espelli chiavetta" = "Eject USB stick";
+
+/* StoryDockCore: card summaries (plural "summary.toDownload" is in Localizable.stringsdict) */
+"summary.empty" = "No tracks available";
+"summary.confirmed" = "Confirmed: it will be downloaded again";
+"summary.changed" = "Section changed";
+"summary.unverified" = "Already on the stick";
+"summary.upToDate" = "Up to date";
+
+/* StoryDockCore: error messages (AppError) */
+"error.chiavettaNonMontata" = "The FABA USB stick is not connected. Connect it to your Mac and try again.";
+"error.passwordErrata" = "Wrong email or password, or your sign-in has expired. Enter your email and password again.";
+"error.accessoNonSupportato" = "This type of sign-in (for example with a verification code) is not supported. Sign in with email and password in the FABA app, then try again here.";
+"error.reteAssente" = "No Internet connection. Check your Wi-Fi and try again.";
+"error.serverNonRisponde" = "The FABA server is not responding. Try again in a few minutes.";
+"error.spazioEsaurito" = "There is not enough space on the USB stick for this track. Free up some space and try again.";
+"error.fileNonScrivibile" = "The file could not be written to the USB stick. Check that it is not write-protected and try again.";
+"error.chiavettaRimossa" = "The USB stick was removed during the copy. Plug it back in and start the sync again.";
+"error.statoIlleggibile" = "The file with the sync status is damaged and has not been changed. Contact the person who installed the app for you.";
+"error.codiceNonRiconosciuto" = "Code not recognized";
+"error.codiceVuoto" = "Enter the code to add.";
+"error.linkScaduto" = "The download link has expired or the download is incomplete. Go back to the library and try again.";
+"error.sconosciuto" = "Something went wrong. Try again later.";

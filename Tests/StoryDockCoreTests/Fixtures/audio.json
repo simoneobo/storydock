@@ -1,0 +1,118 @@
+{
+  "data": [
+    {
+      "sectionId": "T0001",
+      "chapters": [
+        {
+          "id": "T0001-1",
+          "character": "Example Story One",
+          "characterDir": "T0001",
+          "audioUrl": "https://example.invalid/a.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0001-2",
+          "character": "Example Story One",
+          "characterDir": "T0001",
+          "audioUrl": "https://example.invalid/T0001/2.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0001-3",
+          "character": "Example Story One",
+          "characterDir": "T0001",
+          "audioUrl": "https://example.invalid/T0001/3.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        }
+      ]
+    },
+    {
+      "sectionId": "T0002",
+      "chapters": [
+        {
+          "id": "T0002-1",
+          "character": "Example Story Two",
+          "characterDir": "T0002",
+          "audioUrl": "https://example.invalid/T0002/1.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0002-2",
+          "character": "Example Story Two",
+          "characterDir": "T0002",
+          "audioUrl": null,
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0002-3",
+          "character": "Example Story Two",
+          "characterDir": "T0002",
+          "audioUrl": "https://example.invalid/T0002/3.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0002-4",
+          "character": "Example Story Two",
+          "characterDir": "T0002",
+          "audioUrl": "https://example.invalid/T0002/4.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        }
+      ]
+    },
+    {
+      "sectionId": "T0003",
+      "chapters": [
+        {
+          "id": "T0003-1",
+          "character": "Example Story Three",
+          "characterDir": "T0003",
+          "audioUrl": "https://example.invalid/T0003/1.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0003-2",
+          "character": "Example Story Three",
+          "characterDir": "T0003",
+          "audioUrl": "https://example.invalid/T0003/2.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0003-3",
+          "character": "Example Story Three",
+          "characterDir": "T0003",
+          "audioUrl": "https://example.invalid/T0003/3.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0003-4",
+          "character": "Example Story Three",
+          "characterDir": "T0003",
+          "audioUrl": "https://example.invalid/T0003/4.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        },
+        {
+          "id": "T0003-5",
+          "character": "Example Story Three",
+          "characterDir": "T0003",
+          "audioUrl": "https://example.invalid/T0003/5.mp3",
+          "lastUpdate": "2000-01-01T00:00:00.000000Z",
+          "extraField": "ignored"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "unknown": true
+  }
+}

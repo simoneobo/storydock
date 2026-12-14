@@ -1,0 +1,95 @@
+/* StoryDock - Italiano. Used when Italian is in the Mac's preferred languages.
+   SwiftUI keys are the Italian source text, so each value equals its key. StoryDockCore keys ("error.*", "summary.*")
+   must match the Italian text in code (AppError.swift, SectionSummary.swift). Plurals are in Localizable.stringsdict.
+   Keep the same keys as en.lproj (checked by LocalizationTests). */
+
+/* App and About window */
+"StoryDock" = "StoryDock";
+"Informazioni su StoryDock" = "Informazioni su StoryDock";
+"Connect. Sync. Listen." = "Connect. Sync. Listen.";
+"Versione %@ (%@)" = "Versione %@ (%@)";
+"Versione %@" = "Versione %@";
+"Versione di sviluppo" = "Versione di sviluppo";
+"StoryDock è un progetto indipendente e non ufficiale, non affiliato a FABA." = "StoryDock è un progetto indipendente e non ufficiale, non affiliato a FABA.";
+
+/* Common */
+"Caricamento…" = "Caricamento…";
+"Qualcosa è andato storto" = "Qualcosa è andato storto";
+"Esci" = "Esci";
+"Riprova" = "Riprova";
+"Annulla" = "Annulla";
+
+/* Login */
+"Accedi con il tuo account FABA" = "Accedi con il tuo account FABA";
+"Email" = "Email";
+"Password" = "Password";
+"Ricordami" = "Ricordami";
+"Accedi" = "Accedi";
+
+/* Library */
+"Aggiungi nuova storia…" = "Aggiungi nuova storia…";
+"Sincronizza" = "Sincronizza";
+"Chiavetta" = "Chiavetta";
+"Scegli cartella…" = "Scegli cartella…";
+"Collega la chiavetta FABA-BOX" = "Collega la chiavetta FABA-BOX";
+"Collega la chiavetta al Mac, poi premi \"Cerca di nuovo\". Oppure scegli a mano la cartella della chiavetta." = "Collega la chiavetta al Mac, poi premi \"Cerca di nuovo\". Oppure scegli a mano la cartella della chiavetta.";
+"La cartella scelta non contiene MKI01." = "La cartella scelta non contiene MKI01.";
+"Cerca di nuovo" = "Cerca di nuovo";
+"Nessun contenuto da scaricare per questo account." = "Nessun contenuto da scaricare per questo account.";
+"Aggiorna" = "Aggiorna";
+
+/* Section card */
+"Riscarica questa sezione" = "Riscarica questa sezione";
+"Altre azioni" = "Altre azioni";
+"Conferma: riscarica le tracce cambiate" = "Conferma: riscarica le tracce cambiate";
+"Mostra dettagli" = "Mostra dettagli";
+"Nascondi dettagli" = "Nascondi dettagli";
+"presente" = "presente";
+"presente, non verificata" = "presente, non verificata";
+"mancante" = "mancante";
+"da aggiornare" = "da aggiornare";
+"cambiata: serve riscaricarla" = "cambiata: serve riscaricarla";
+
+/* Pairing sheet */
+"Aggiungi una nuova storia" = "Aggiungi una nuova storia";
+"Scrivi il codice che ti hanno dato con la nuova storia: verrà collegata al tuo account e potrai scaricarla sulla chiavetta." = "Scrivi il codice che ti hanno dato con la nuova storia: verrà collegata al tuo account e potrai scaricarla sulla chiavetta.";
+"Codice" = "Codice";
+"Chiudi" = "Chiudi";
+"Aggiungi" = "Aggiungi";
+"Vuoi aggiungere la storia con il codice %@ al tuo account?" = "Vuoi aggiungere la storia con il codice %@ al tuo account?";
+
+/* Sync and end screen */
+"Sincronizzazione in corso" = "Sincronizzazione in corso";
+"Preparazione…" = "Preparazione…";
+"Traccia" = "Traccia";
+"Totale: %lld di %lld" = "Totale: %lld di %lld";
+"Sincronizzazione finita" = "Sincronizzazione finita";
+"Scaricate: %lld" = "Scaricate: %lld";
+"Saltate: %lld" = "Saltate: %lld";
+"Fallite: %lld" = "Fallite: %lld";
+"Chiavetta espulsa: puoi scollegarla." = "Chiavetta espulsa: puoi scollegarla.";
+"Non è stato possibile espellere la chiavetta. Chiudi le finestre che la usano e riprova." = "Non è stato possibile espellere la chiavetta. Chiudi le finestre che la usano e riprova.";
+"Torna alla libreria" = "Torna alla libreria";
+"Espelli chiavetta" = "Espelli chiavetta";
+
+/* StoryDockCore: card summaries (plural "summary.toDownload" is in Localizable.stringsdict) */
+"summary.empty" = "Nessuna traccia disponibile";
+"summary.confirmed" = "Confermata: verrà riscaricata";
+"summary.changed" = "Sezione cambiata";
+"summary.unverified" = "Già sulla chiavetta";
+"summary.upToDate" = "Aggiornata";
+
+/* StoryDockCore: error messages (AppError) */
+"error.chiavettaNonMontata" = "La chiavetta FABA non è collegata. Collegala al Mac e riprova.";
+"error.passwordErrata" = "Email o password non corrette, oppure l'accesso è scaduto. Inserisci di nuovo email e password.";
+"error.accessoNonSupportato" = "Questo tipo di accesso (per esempio con codice di verifica) non è supportato. Accedi con email e password dall'app FABA, poi riprova qui.";
+"error.reteAssente" = "Manca la connessione a Internet. Controlla il Wi-Fi e riprova.";
+"error.serverNonRisponde" = "Il server FABA non risponde. Riprova tra qualche minuto.";
+"error.spazioEsaurito" = "Non c'è abbastanza spazio sulla chiavetta per questa traccia. Libera spazio e riprova.";
+"error.fileNonScrivibile" = "Non è stato possibile scrivere il file sulla chiavetta. Controlla che non sia protetta da scrittura e riprova.";
+"error.chiavettaRimossa" = "La chiavetta è stata rimossa durante la copia. Ricollegala e avvia di nuovo la sincronizzazione.";
+"error.statoIlleggibile" = "Il file con lo stato delle sincronizzazioni è danneggiato e non è stato modificato. Contatta chi ti ha installato l'app.";
+"error.codiceNonRiconosciuto" = "Codice non riconosciuto";
+"error.codiceVuoto" = "Scrivi il codice da collegare.";
+"error.linkScaduto" = "Il link di download è scaduto o lo scaricamento è incompleto. Torna alla libreria e riprova.";
+"error.sconosciuto" = "Qualcosa è andato storto. Riprova più tardi.";

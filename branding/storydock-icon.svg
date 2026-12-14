@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">StoryDock icon</title>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#5146C9"/>
+  <path d="M30 35 Q47 28 64 42 Q81 28 98 35 L98 77 Q81 70 64 84 Q47 70 30 77 Z" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M64 42 V83" stroke="#FFFFFF" stroke-width="3.5"/>
+  <path d="M43 98 H85" stroke="#A8F0D0" stroke-width="6" stroke-linecap="round"/>
+</svg>

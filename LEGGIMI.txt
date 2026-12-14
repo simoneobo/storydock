@@ -1,0 +1,20 @@
+ITALIANO
+
+StoryDock: estrai lo zip e trascina StoryDock.app in Applicazioni.
+Serve un Mac con Apple Silicon e macOS 26 o successivo.
+La prima volta apri l'app: macOS la blocca perché non è firmata da Apple (il tasto destro, Apri, non basta). Poi vai in Impostazioni di Sistema, Privacy e sicurezza, premi "Apri comunque" e conferma.
+L'app è in italiano se il Mac è in italiano, altrimenti in inglese.
+StoryDock è un progetto indipendente e non ufficiale, non affiliato a FABA.
+L'app dipende da un'API non ufficiale di FABA che può cambiare senza preavviso.
+La password non viene mai salvata: nel Portachiavi resta solo un token, e solo se attivi "Ricordami".
+
+
+ENGLISH
+
+StoryDock: unzip the file and drag StoryDock.app to Applications.
+You need a Mac with Apple Silicon and macOS 26 or later.
+Open the app once: macOS blocks it because it is not signed by Apple (right-click, Open is not enough). Then go to System Settings, Privacy & Security, click "Open Anyway" and confirm.
+The app is in Italian if your Mac is set to Italian, otherwise in English.
+StoryDock is an independent, unofficial project, not affiliated with FABA.
+The app relies on an unofficial FABA API that can change without notice.
+Your password is never saved: only a token is kept in the Keychain, and only if you turn on "Remember me".
