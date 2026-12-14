@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StoryDock – Unofficial, open-source FABA desktop alternative for macOS</title>
+<meta name="description" content="StoryDock is an unofficial, open-source alternative to the official FABA desktop application for managing and syncing your stories onto the FABA-BOX USB stick. macOS only.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="StoryDock – Connect. Sync. Listen.">
+<meta property="og:description" content="An unofficial, open-source alternative to the official FABA desktop application. macOS only.">
+<link rel="icon" type="image/svg+xml" href="assets/storydock-icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main"><span data-lang="en" lang="en">Skip to content</span><span data-lang="it" lang="it">Vai al contenuto</span></a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="assets/storydock-icon.svg" alt="" width="32" height="32">
+      <span>StoryDock</span>
+    </a>
+    <div class="lang-toggle" id="lang-toggle" role="group" aria-label="Language / Lingua" hidden>
+      <button type="button" data-set-lang="it" aria-pressed="false" lang="it">IT</button>
+      <button type="button" data-set-lang="en" aria-pressed="true" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap">
+      <img class="hero-icon" src="assets/storydock-icon.svg" alt="StoryDock icon: an open white book on an indigo rounded square with a mint docking line" width="176" height="176">
+      <div>
+        <h1 id="hero-title">StoryDock</h1>
+        <p class="tagline">Connect. Sync. Listen.</p>
+        <p class="lead">
+          <span data-lang="en" lang="en">An unofficial, open-source alternative to the official FABA desktop application for managing and syncing your stories onto the FABA-BOX USB stick, macOS only.</span>
+          <span data-lang="it" lang="it">Un’alternativa open source e non ufficiale all’applicazione desktop ufficiale FABA per gestire e sincronizzare le tue storie sulla chiavetta USB FABA-BOX, solo macOS.</span>
+        </p>
+        <p><span class="platform-note">
+          <span data-lang="en" lang="en">macOS 26 or later · Apple Silicon</span>
+          <span data-lang="it" lang="it">macOS 26 o successivo · Apple Silicon</span>
+        </span></p>
+        <div class="download" id="download">
+          <p class="btn-disabled" aria-disabled="true">
+            <span data-lang="en" lang="en">Download — coming soon</span>
+            <span data-lang="it" lang="it">Download — in arrivo</span>
+          </p>
+          <span class="badge">
+            <span data-lang="en" lang="en">No release yet</span>
+            <span data-lang="it" lang="it">Nessuna release</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <h2 id="features-title"><span data-lang="en" lang="en">Features</span><span data-lang="it" lang="it">Funzionalità</span></h2>
+      <ul class="grid cols">
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Your own account</span><span data-lang="it" lang="it">Il tuo account</span></h3>
+          <p><span data-lang="en" lang="en">Sign in with your FABA account, the same one used by the official application. Accounts that require a password change or multi-factor authentication are not supported.</span><span data-lang="it" lang="it">Accedi con il tuo account FABA, lo stesso usato dall’applicazione ufficiale. Gli account che richiedono un cambio password o l’autenticazione a più fattori non sono supportati.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Stories as cards</span><span data-lang="it" lang="it">Storie in schede</span></h3>
+          <p><span data-lang="en" lang="en">See the stories your account has access to, each with a plain-language status such as “Already on the stick”. File details only on request.</span><span data-lang="it" lang="it">Vedi le storie a cui il tuo account ha accesso, ciascuna con uno stato in linguaggio semplice, ad esempio «Già sulla chiavetta». I dettagli dei file solo su richiesta.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Sync to the stick</span><span data-lang="it" lang="it">Sincronizza sulla chiavetta</span></h3>
+          <p><span data-lang="en" lang="en">Copy missing and changed tracks to the FABA-BOX USB stick, with a progress view and a Cancel button.</span><span data-lang="it" lang="it">Copia sulla chiavetta USB FABA-BOX le tracce mancanti e modificate, con avanzamento e pulsante Annulla.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Download again</span><span data-lang="it" lang="it">Scarica di nuovo</span></h3>
+          <p><span data-lang="en" lang="en">Download a single story again when you want to replace its files on the stick.</span><span data-lang="it" lang="it">Scarica di nuovo una singola storia quando vuoi sostituire i suoi file sulla chiavetta.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Eject from the app</span><span data-lang="it" lang="it">Espelli dall’app</span></h3>
+          <p><span data-lang="en" lang="en">Eject the stick without leaving the app.</span><span data-lang="it" lang="it">Espelli la chiavetta senza uscire dall’app.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Add a new story</span><span data-lang="it" lang="it">Aggiungi una nuova storia</span></h3>
+          <p><span data-lang="en" lang="en">Enter the code that came with a story to link it to your account. You confirm explicitly before anything is sent. This flow is not yet verified (see limitations).</span><span data-lang="it" lang="it">Inserisci il codice fornito con una storia per collegarla al tuo account. Confermi esplicitamente prima che venga inviato qualcosa. Questa funzione non è ancora verificata (vedi limitazioni).</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Remember me</span><span data-lang="it" lang="it">Ricordami</span></h3>
+          <p><span data-lang="en" lang="en">Optional: stay signed in between launches.</span><span data-lang="it" lang="it">Facoltativo: resta connesso tra un avvio e l’altro.</span></p>
+        </li>
+        <li class="card">
+          <h3><span data-lang="en" lang="en">Italian and English</span><span data-lang="it" lang="it">Italiano e inglese</span></h3>
+          <p><span data-lang="en" lang="en">The interface follows your Mac’s language: Italian if Italian comes first, English otherwise. There is no in-app language switch.</span><span data-lang="it" lang="it">L’interfaccia segue la lingua del Mac: italiano se l’italiano viene per primo, inglese in tutti gli altri casi. Nell’app non c’è un selettore di lingua.</span></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title"><span data-lang="en" lang="en">How it works</span><span data-lang="it" lang="it">Come funziona</span></h2>
+      <ol class="steps">
+        <li><span data-lang="en" lang="en">Plug in the FABA-BOX stick.</span><span data-lang="it" lang="it">Collega la chiavetta FABA-BOX.</span></li>
+        <li><span data-lang="en" lang="en">Open StoryDock and sign in. Turn on “Remember me” only on a Mac you trust.</span><span data-lang="it" lang="it">Apri StoryDock e accedi. Attiva «Ricordami» solo su un Mac di cui ti fidi.</span></li>
+        <li><span data-lang="en" lang="en">Review the stories and their status, then start the sync. You can cancel at any time.</span><span data-lang="it" lang="it">Controlla le storie e il loro stato, poi avvia la sincronizzazione. Puoi annullare in qualsiasi momento.</span></li>
+        <li><span data-lang="en" lang="en">Eject the stick from the app before unplugging it.</span><span data-lang="it" lang="it">Espelli la chiavetta dall’app prima di scollegarla.</span></li>
+      </ol>
+      <p class="muted" style="margin-top:1rem">
+        <span data-lang="en" lang="en">Tracks are copied byte for byte, only those the FABA service lists for your account. Keep a backup of the stick: replaced files are not backed up and there is no undo.</span>
+        <span data-lang="it" lang="it">Le tracce vengono copiate byte per byte, solo quelle che il servizio FABA elenca per il tuo account. Fai una copia di sicurezza della chiavetta: i file sostituiti non vengono salvati e non c’è modo di annullare.</span>
+      </p>
+    </div>
+  </section>
+
+  <section class="alt" id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title"><span data-lang="en" lang="en">Install</span><span data-lang="it" lang="it">Installazione</span></h2>
+      <p>
+        <span data-lang="en" lang="en">Requires a Mac with Apple Silicon and macOS 26 or later. No binaries are published yet; for now StoryDock is built from source. If you have a zip built from the project, unzip it and drag StoryDock.app to Applications.</span>
+        <span data-lang="it" lang="it">Serve un Mac con Apple Silicon e macOS 26 o successivo. Non sono ancora pubblicati file eseguibili: per ora StoryDock si compila dai sorgenti. Se hai uno zip compilato dal progetto, estrailo e trascina StoryDock.app in Applicazioni.</span>
+      </p>
+      <p>
+        <span data-lang="en" lang="en">Builds are ad-hoc signed, not signed with an Apple Developer ID and not notarized, so macOS blocks the first launch (right-click, Open is usually not enough):</span>
+        <span data-lang="it" lang="it">Le build sono firmate ad-hoc, non con un Apple Developer ID e non notarizzate, quindi macOS blocca il primo avvio (il tasto destro, Apri, di solito non basta):</span>
+      </p>
+      <ol class="steps">
+        <li><span data-lang="en" lang="en">Open StoryDock once. macOS blocks it.</span><span data-lang="it" lang="it">Apri StoryDock una volta. macOS lo blocca.</span></li>
+        <li><span data-lang="en" lang="en">Go to System Settings → Privacy &amp; Security.</span><span data-lang="it" lang="it">Vai in Impostazioni di Sistema → Privacy e sicurezza.</span></li>
+        <li><span data-lang="en" lang="en">Click “Open Anyway” next to the StoryDock message and confirm.</span><span data-lang="it" lang="it">Premi «Apri comunque» accanto al messaggio su StoryDock e conferma.</span></li>
+      </ol>
+      <p class="muted" style="margin-top:1rem">
+        <span data-lang="en" lang="en">Only do this for builds you trust.</span>
+        <span data-lang="it" lang="it">Fallo solo per build di cui ti fidi.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="limitations" aria-labelledby="limits-title">
+    <div class="wrap">
+      <h2 id="limits-title"><span data-lang="en" lang="en">Known limitations</span><span data-lang="it" lang="it">Limitazioni note</span></h2>
+      <p>
+        <span data-lang="en" lang="en">StoryDock is early and experimental (version 0.1.0). Treat every build as a preview.</span>
+        <span data-lang="it" lang="it">StoryDock è in fase iniziale e sperimentale (versione 0.1.0). Considera ogni build un’anteprima.</span>
+      </p>
+      <ul class="plain">
+        <li><span data-lang="en" lang="en"><strong>Unofficial service:</strong> StoryDock uses an undocumented FABA web service. It may change or block third-party clients at any time, and StoryDock may break without notice.</span><span data-lang="it" lang="it"><strong>Servizio non ufficiale:</strong> StoryDock usa un servizio web FABA non documentato. Può cambiare o bloccare client di terze parti in qualsiasi momento e StoryDock potrebbe smettere di funzionare senza preavviso.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Unsigned app:</strong> not signed with a Developer ID and not notarized.</span><span data-lang="it" lang="it"><strong>App non firmata:</strong> senza firma Developer ID e non notarizzata.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Keychain prompt:</strong> every rebuild has a different signature, so macOS asks again for permission to read the saved sign-in. Choose “Always Allow” or sign in again.</span><span data-lang="it" lang="it"><strong>Richiesta Portachiavi:</strong> ogni nuova build ha una firma diversa, quindi macOS chiede di nuovo il permesso di leggere l’accesso salvato. Scegli «Consenti sempre» oppure accedi di nuovo.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Pairing not verified:</strong> adding a new story was built from the behavior of the official application and has never been tested against the real service. It changes the state of a real account: use only codes that belong to you.</span><span data-lang="it" lang="it"><strong>Abbinamento non verificato:</strong> l’aggiunta di una nuova storia è stata realizzata a partire dal comportamento dell’applicazione ufficiale e non è mai stata provata sul servizio reale. Modifica lo stato di un account reale: usa solo codici che ti appartengono.</span></li>
+        <li><span data-lang="en" lang="en"><strong>macOS only:</strong> no Windows, Linux, iOS or iPadOS versions, and none planned. Only Apple Silicon and macOS 26 or later have been tested.</span><span data-lang="it" lang="it"><strong>Solo macOS:</strong> nessuna versione per Windows, Linux, iOS o iPadOS, e nessuna prevista. Sono stati provati solo Apple Silicon e macOS 26 o successivo.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Devices:</strong> only FABA-BOX USB storage is described and tested. Other FABA products and storage layouts are not claimed to work.</span><span data-lang="it" lang="it"><strong>Dispositivi:</strong> è descritta e provata solo la memoria USB FABA-BOX. Per altri prodotti FABA o altre strutture di memoria non si garantisce il funzionamento.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Languages:</strong> the app is available in Italian and English only; other system languages get English.</span><span data-lang="it" lang="it"><strong>Lingue:</strong> l’app è disponibile solo in italiano e inglese; le altre lingue di sistema ottengono l’inglese.</span></li>
+        <li><span data-lang="en" lang="en"><strong>Stick content:</strong> tracks already on the stick that StoryDock has no record of show as “present, not verified”, and tracks removed from the service are not removed from the stick.</span><span data-lang="it" lang="it"><strong>Contenuto della chiavetta:</strong> le tracce già presenti che StoryDock non conosce appaiono come «presente, non verificata» e le tracce rimosse dal servizio non vengono rimosse dalla chiavetta.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" id="privacy" aria-labelledby="privacy-title">
+    <div class="wrap">
+      <h2 id="privacy-title"><span data-lang="en" lang="en">Privacy</span><span data-lang="it" lang="it">Privacy</span></h2>
+      <ul class="plain">
+        <li><span data-lang="en" lang="en">No analytics and no telemetry. StoryDock does not send data to its developers.</span><span data-lang="it" lang="it">Nessuna analisi d’uso e nessuna telemetria. StoryDock non invia dati agli sviluppatori.</span></li>
+        <li><span data-lang="en" lang="en">The app contacts Amazon Cognito, the FABA service and the download addresses that service returns.</span><span data-lang="it" lang="it">L’app contatta Amazon Cognito, il servizio FABA e gli indirizzi di download restituiti da quel servizio.</span></li>
+        <li><span data-lang="en" lang="en">Your password is never stored. With “Remember me”, only a token is kept in the macOS Keychain.</span><span data-lang="it" lang="it">La password non viene mai salvata. Con «Ricordami» nel Portachiavi di macOS resta solo un token.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="license" aria-labelledby="license-title">
+    <div class="wrap">
+      <h2 id="license-title"><span data-lang="en" lang="en">License</span><span data-lang="it" lang="it">Licenza</span></h2>
+      <p>
+        <span data-lang="en" lang="en">StoryDock is released under the MIT License. Copyright © Obo. The license covers only the code written for this project; it grants no rights to FABA trademarks, content or services.</span>
+        <span data-lang="it" lang="it">StoryDock è rilasciato con licenza MIT. Copyright © Obo. La licenza copre solo il codice scritto per questo progetto; non concede alcun diritto su marchi, contenuti o servizi FABA.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="disclaimer" aria-labelledby="disclaimer-title">
+    <div class="wrap">
+      <div class="disclaimer">
+        <h2 id="disclaimer-title"><span data-lang="en" lang="en">Disclaimer</span><span data-lang="it" lang="it">Avvertenza</span></h2>
+        <p><strong><span data-lang="en" lang="en">StoryDock is an independent, unofficial open-source project.</span><span data-lang="it" lang="it">StoryDock è un progetto open source indipendente e non ufficiale.</span></strong></p>
+        <ul class="plain">
+          <li><span data-lang="en" lang="en">It is not affiliated with, endorsed, sponsored, authorized or supported by FABA or its respective rights holders.</span><span data-lang="it" lang="it">Non è affiliato a FABA o ai rispettivi titolari dei diritti, né approvato, sponsorizzato, autorizzato o supportato da essi.</span></li>
+          <li><span data-lang="en" lang="en">FABA and all related trademarks, product names, characters and copyrighted materials belong to their respective owners.</span><span data-lang="it" lang="it">FABA e tutti i marchi, nomi di prodotto, personaggi e materiali protetti da copyright correlati appartengono ai rispettivi proprietari.</span></li>
+          <li><span data-lang="en" lang="en">References to FABA are used solely to identify the products for which StoryDock is intended to provide interoperability.</span><span data-lang="it" lang="it">I riferimenti a FABA servono solo a identificare i prodotti con cui StoryDock intende offrire interoperabilità.</span></li>
+          <li><span data-lang="en" lang="en">StoryDock is not intended to replace the purchase of original products or licensed audio content.</span><span data-lang="it" lang="it">StoryDock non intende sostituire l’acquisto dei prodotti originali o dei contenuti audio con licenza.</span></li>
+          <li><span data-lang="en" lang="en">Users are responsible for ensuring that their use of the software complies with applicable laws and third-party terms and conditions.</span><span data-lang="it" lang="it">Gli utenti sono responsabili di verificare che l’uso del software rispetti le leggi applicabili e i termini e le condizioni di terzi.</span></li>
+          <li><span data-lang="en" lang="en">Compatibility with FABA devices is not guaranteed and may change over time.</span><span data-lang="it" lang="it">La compatibilità con i dispositivi FABA non è garantita e può cambiare nel tempo.</span></li>
+        </ul>
+        <p>
+          <span data-lang="en" lang="en">StoryDock is provided “AS IS”, without warranty of any kind, to the extent permitted by applicable law.</span>
+          <span data-lang="it" lang="it">StoryDock è fornito «COSÌ COM’È» (“AS IS”), senza garanzie di alcun tipo, nei limiti consentiti dalla legge applicabile.</span>
+        </p>
+        <p>
+          <span data-lang="en" lang="en">For official software, customer support and product information, please refer to the manufacturer’s official website: <a href="https://www.myfaba.com/">https://www.myfaba.com/</a>.</span>
+          <span data-lang="it" lang="it">Per software ufficiale, assistenza clienti e informazioni sui prodotti, fai riferimento al sito ufficiale del produttore: <a href="https://www.myfaba.com/">https://www.myfaba.com/</a>.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap muted">
+    <span data-lang="en" lang="en">StoryDock · MIT License · Independent project, not affiliated with FABA.</span>
+    <span data-lang="it" lang="it">StoryDock · Licenza MIT · Progetto indipendente, non affiliato a FABA.</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
