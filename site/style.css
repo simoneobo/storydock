@@ -148,7 +148,8 @@ section { padding-block: 3.5rem; }
 
 /* Screenshot */
 .shot { text-align: center; }
-.shot img { max-width: 100%; height: auto; border: 1px solid var(--color-border); border-radius: var(--radius-card); }
+/* The border, rounded corners and shadow are part of the image files. */
+.shot img { max-width: 100%; height: auto; }
 .caption { margin: .75rem 0 0; font-size: .95rem; }
 
 /* Cards */
