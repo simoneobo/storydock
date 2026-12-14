@@ -10,7 +10,7 @@
 
 StoryDock is an independently developed desktop application designed to help FABA device owners manage and synchronize their audio characters through a simple, modern interface.
 
-The project aims to provide an alternative to the official desktop application, with a focus on usability, transparency and community-driven development.
+The project aims to provide an alternative to the official desktop application, native to Apple silicon Macs, with a focus on usability, transparency and community-driven development.
 
 > **macOS only.** StoryDock is a native macOS application (SwiftUI, macOS Keychain). It requires macOS 26 or later. There are no Windows, Linux, iOS or iPadOS versions, and none are planned at this time.
 
