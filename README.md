@@ -35,6 +35,10 @@ StoryDock is provided “AS IS”, without warranty of any kind, to the extent p
 
 For official software, customer support and product information, please refer to the manufacturer's official website: https://www.myfaba.com/.
 
+## Why StoryDock
+
+On the author's Mac, macOS lists the official FABA desktop application (myFaba Desktop App) among the Intel-based apps that run through Rosetta and, according to the system's own notice, will not open in macOS 28. StoryDock is a native Apple silicon application, so it does not depend on Rosetta. This is a statement about the state of things at the time of writing, not a judgment on the official application, and it may become outdated: check the manufacturer's website for current information.
+
 ## Status
 
 Early and experimental (version 0.1.0). StoryDock talks to an undocumented FABA web service, the same one used by the official application. That service is not a public API: it can change or stop working at any time, and StoryDock may break without notice. Treat every build as a preview.
