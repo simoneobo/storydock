@@ -124,17 +124,18 @@ section { padding-block: 3.5rem; }
   align-items: center;
   gap: .75rem;
 }
-.btn-disabled {
+.btn {
   display: inline-block;
   margin: 0;
   padding: .75rem 1.25rem;
-  border: 2px dashed var(--color-muted);
+  border: 2px solid var(--color-action);
   border-radius: var(--radius-control);
-  background: transparent;
-  color: var(--color-muted);
+  background: var(--color-action);
+  color: var(--color-on-action);
   font-weight: 600;
-  cursor: not-allowed;
+  text-decoration: none;
 }
+.btn:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .badge {
   display: inline-block;
   padding: .2rem .65rem;

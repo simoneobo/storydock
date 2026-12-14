@@ -81,9 +81,9 @@ Keep a backup of the stick if its content matters to you. There is no undo.
 
 ## Installation
 
-No signed binaries are published at this time. Build the app from source (see below).
+A preview build (ad-hoc signed, not notarized) is available on the [Releases page](https://github.com/simoneobo/storydock/releases). You can also build the app from source (see below).
 
-If you obtain a zip produced by `Scripts/build-app.sh`, unzip it and drag `StoryDock.app` to Applications. The app is only ad-hoc signed, not signed with an Apple Developer ID and not notarized, so macOS blocks it on first launch. On recent macOS versions, right-click → Open is usually not enough: open the app once (it is blocked), then go to System Settings → Privacy & Security, click "Open Anyway" next to the StoryDock message and confirm. Only do this for builds you trust.
+Unzip the downloaded `StoryDock.zip` (or a zip produced by `Scripts/build-app.sh`) and drag `StoryDock.app` to Applications. The app is only ad-hoc signed, not signed with an Apple Developer ID and not notarized, so macOS blocks it on first launch. On recent macOS versions, right-click → Open is usually not enough: open the app once (it is blocked), then go to System Settings → Privacy & Security, click "Open Anyway" next to the StoryDock message and confirm. Only do this for builds you trust.
 
 ## Usage
 
