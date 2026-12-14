@@ -3,7 +3,8 @@ import StoryDockCore
 
 @main
 struct StoryDockApp: App {
-    @State private var model = AppModel()
+    // STORYDOCK_DEMO=1 selects the offline demo with synthetic stories (for screenshots).
+    @State private var model = DemoMode.isEnabled ? DemoMode.makeModel() : AppModel()
 
     var body: some Scene {
         WindowGroup("StoryDock") {

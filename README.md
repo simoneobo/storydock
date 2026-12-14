@@ -14,6 +14,12 @@ The project aims to provide an alternative to the official desktop application, 
 
 > **macOS only.** StoryDock is a native macOS application (SwiftUI, macOS Keychain). It requires macOS 26 or later. There are no Windows, Linux, iOS or iPadOS versions, and none are planned at this time.
 
+<p align="center">
+  <img src="site/assets/screenshot-library-en.png" alt="StoryDock library view with four example stories shown as cards, each with a status such as Up to date or 3 tracks to download" width="720">
+</p>
+
+<p align="center"><sub>Screenshot with invented example stories (demo mode).</sub></p>
+
 ## ⚠️ Disclaimer
 
 StoryDock is an independent, unofficial open-source project.
@@ -102,6 +108,8 @@ swift build
 swift test
 Scripts/build-app.sh
 ```
+
+To try the interface without an account, a stick or a network connection, launch the built app in demo mode: `STORYDOCK_DEMO=1 build/StoryDock.app/Contents/MacOS/StoryDock`. It shows invented stories, makes no network request and never touches the Keychain or `/Volumes`.
 
 `Scripts/build-app.sh` builds the release product, assembles an ad-hoc signed `build/StoryDock.app` and a zip in `build/StoryDock.zip`.
 
